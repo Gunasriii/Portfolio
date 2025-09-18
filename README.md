@@ -250,9 +250,9 @@ Found a bug or want to contribute?
 ## 📧 Support
 
 Need help customizing your portfolio? Reach out:
-- Email: alex.rodriguez@email.com
-- LinkedIn: [linkedin.com/in/alexrodriguez](https://linkedin.com/in/alexrodriguez)
-- GitHub: [github.com/alexrodriguez](https://github.com/alexrodriguez)
+- Email: gunasri1112@email.com
+- LinkedIn: [@gunasri](https://www.linkedin.com/in/gunasrikondoju/)
+
 
 ---
 
